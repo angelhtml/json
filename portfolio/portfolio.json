@@ -118,6 +118,16 @@
         "image" : "https://iili.io/2fzzL5x.png",
         "alt" : "Ramsay",
         "description":""
+    },
+    {
+        "_id":13,
+        "title": "Sound DZign",
+        "technologies" : "React Js",
+        "link" : "https://sound-dzign.netlify.app/",
+        "txt" : "netlify.app/",
+        "image" : "https://iili.io/oBJPzN9.png",
+        "alt" : "Sound DZign",
+        "description":""
     }
 
 ]
