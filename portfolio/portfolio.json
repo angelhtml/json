@@ -138,6 +138,16 @@
         "image" : "https://iili.io/oBdAZFt.png",
         "alt" : "Hostech",
         "description":""
+    },
+    {
+        "_id":15,
+        "title": "Luster",
+        "technologies" : "Next Js",
+        "link" : "https://luste-inc.netlify.app/",
+        "txt" : "netlify.app/",
+        "image" : "https://iili.io/oBlJkHG.gif",
+        "alt" : "luster",
+        "description":"LUSTER transforms your static product images into immersive 2.5D experiences. Customers engage longer, share their designs, and you get real data on what they want"
     }
 
 ]
