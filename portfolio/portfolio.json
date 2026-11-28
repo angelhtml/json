@@ -128,6 +128,16 @@
         "image" : "https://iili.io/oBJPzN9.png",
         "alt" : "Sound DZign",
         "description":""
+    },
+    {
+        "_id":14,
+        "title": "Hostech",
+        "technologies" : "Next Js",
+        "link" : "https://hostech2.netlify.app/",
+        "txt" : "netlify.app/",
+        "image" : "https://iili.io/oBdzLYJ.png",
+        "alt" : "Hostech",
+        "description":""
     }
 
 ]
