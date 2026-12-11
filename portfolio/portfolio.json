@@ -67,7 +67,7 @@
         "txt" : "netlify.app/",
         "image" : "https://iili.io/S8tADF.webp",
         "alt" : "The Clan",
-        "description":""
+        "description":"The NFT Mint website built in Next Js framework"
     },
     {
         "_id":8,
@@ -77,7 +77,7 @@
         "txt" : "Github/angelhtml",
         "image" : "https://repository-images.githubusercontent.com/485481817/f5ac2af0-629d-410d-97fe-2fd6329baa07",
         "alt" : "Discord Trading Bot",
-        "description":""
+        "description":"This Bot can scanning all of market every couple minutes and then will be select a position and send a message on your discord server"
     },
     {
         "_id":9,
@@ -87,7 +87,7 @@
         "txt" : "netlify.app/",
         "image" : "https://iili.io/S8ZR44.webp",
         "alt" : "Dawn Fm Player",
-        "description":""
+        "description":"A music player built in Next Js to work on your browser"
     },
     {
         "_id":10,
@@ -97,7 +97,7 @@
         "txt" : "Github/angelhtml",
         "image" : "https://iili.io/4HdaKQ.png",
         "alt" : "Form generator",
-        "description":""
+        "description":"You can build any web form you want with that"
     },
     {
         "_id":11,
@@ -117,7 +117,7 @@
         "txt" : "netlify.app/",
         "image" : "https://iili.io/2fzzL5x.png",
         "alt" : "Ramsay",
-        "description":""
+        "description":"Realestate template"
     },
     {
         "_id":13,
