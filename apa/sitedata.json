@@ -1,0 +1,53 @@
+[
+  {
+    "games": [
+      {
+        "id": "the_void_corridors",
+        "title": "THE VOID CORRIDORS",
+        "tagline": "A love letter written in interference.",
+        "genre": "Horror / Puzzle",
+        "year": "2024",
+        "url": "https://example.com/velvet-static",
+        "image": "/games/Cap31234ture.png"
+      },
+      {
+        "id": "neon-liturgy",
+        "title": "THUNDER DEFENDERS",
+        "tagline": "Confession, but make it a race.",
+        "genre": "Arcade / Shooter",
+        "year": "2025",
+        "url": "https://example.com/neon-liturgy",
+        "image": "/games/original_512-removebg-preview.png"
+      },
+      {
+        "id": "redline-saint",
+        "title": "HOLA STATION",
+        "tagline": "Fast cars. Bad decisions. Perfect light.",
+        "genre": "Tycoon / Strategy",
+        "year": "2026",
+        "url": "https://example.com/redline-saint",
+        "image": "/games/hola.png"
+      },
+      {
+        "id": "after-hours",
+        "title": "THE LAST LISTENER",
+        "tagline": "Everyone here is lying. Beautifully.",
+        "genre": "Tycoon / Simulator",
+        "year": "2026",
+        "url": "https://example.com/after-hours",
+        "image": "/games/the last listener icon.png"
+      }
+    ],
+    "timer": [
+      {
+        "active": true,
+        "targetDate": "2027-01-01T00:00:00",
+        "startDate": "2026-12-25T00:00:00",
+        "eyebrow": "Next drop",
+        "title": "DOORS OPEN IN",
+        "doneLink": "http://localhast:3001",
+        "doneMessage": "The night has begun"
+      }
+    ]
+  }
+]
